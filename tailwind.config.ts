@@ -1,6 +1,6 @@
 import type { Config } from "tailwindcss";
 
-export default {
+const config: Config = {
   content: [
     "./app/**/*.{js,ts,jsx,tsx,mdx}",
     "./components/**/*.{js,ts,jsx,tsx,mdx}",
@@ -8,7 +8,9 @@ export default {
   theme: {
     extend: {},
   },
-  plugins: {
-    typography: require("@tailwindcss/typography"),
-  },
-} satisfies Config;
+  plugins: [
+    require("@tailwindcss/typography"),
+  ],
+};
+
+export default config;

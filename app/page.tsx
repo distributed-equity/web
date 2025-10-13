@@ -55,6 +55,91 @@ export default function LandingPage() {
         </div>
       </section>
 
+      {/* Unique Features Section */}
+      <section className="w-full bg-base-100 py-16 px-6 text-center border-t border-base-200">
+        <div className="max-w-5xl mx-auto space-y-10">
+          <h3 className="text-2xl font-semibold">What Makes DEL Unique</h3>
+
+          <div className="grid md:grid-cols-2 gap-8 text-left">
+            <div className="space-y-3">
+              <h4 className="font-semibold text-lg text-primary">
+                🧩 Human + Machine Readability
+              </h4>
+              <p className="text-base-content/70">
+                DEL is the first license designed for both humans and AI
+                systems. Inline tags like <code>{{"{DEL:trainable quotable}"}}</code> let
+                algorithms instantly understand permissions and restrictions.
+              </p>
+            </div>
+
+            <div className="space-y-3">
+              <h4 className="font-semibold text-lg text-primary">
+                ⚖️ Legally Grounded
+              </h4>
+              <p className="text-base-content/70">
+                DEL extends international copyright law (Berne Convention) into
+                the AI era, making authorship, consent, and attribution enforceable
+                in automated systems.
+              </p>
+            </div>
+
+            <div className="space-y-3">
+              <h4 className="font-semibold text-lg text-primary">
+                💸 Built-In Micropayments
+              </h4>
+              <p className="text-base-content/70">
+                Through the <code>micropay</code> flag and wallet metadata, creators can
+                receive automatic micropayments when their work is used by AI
+                systems.
+              </p>
+            </div>
+
+            <div className="space-y-3">
+              <h4 className="font-semibold text-lg text-primary">
+                🔐 Granular Control
+              </h4>
+              <p className="text-base-content/70">
+                Each flag defines specific rights — from <code>trainable</code> to{" "}
+                <code>noai</code> — allowing precise control over how content is
+                used, quoted, or trained on.
+              </p>
+            </div>
+
+            <div className="space-y-3">
+              <h4 className="font-semibold text-lg text-primary">
+                🪞 Moral Rights by Design
+              </h4>
+              <p className="text-base-content/70">
+                Attribution, authorship, and integrity are not optional. DEL
+                ensures creators are always acknowledged wherever their work
+                appears.
+              </p>
+            </div>
+
+            <div className="space-y-3">
+              <h4 className="font-semibold text-lg text-primary">
+                🌍 Open, Decentralized & Extensible
+              </h4>
+              <p className="text-base-content/70">
+                Each version of DEL is recorded as a numbered block — a living,
+                evolving protocol for equitable AI and digital provenance.
+              </p>
+            </div>
+
+            <div className="space-y-3 md:col-span-2">
+              <h4 className="font-semibold text-lg text-primary">
+                🧠 Purpose-Driven Philosophy
+              </h4>
+              <p className="text-base-content/70">
+                DEL operationalizes ethics — turning principles like attribution,
+                consent, and compensation into machine-enforceable, legally
+                grounded code.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* Footer */}
       <footer className="w-full py-6 border-t border-base-200 text-center text-sm text-base-content/70">
         <p>

@@ -45,7 +45,7 @@ export default function LandingPage() {
       {/* Info Section */}
       <section className="w-full bg-base-200 py-12 text-center px-6">
         <div className="max-w-3xl mx-auto space-y-4">
-          <h3 className="text-2xl font-semibold">What We're Building</h3>
+          <h3 className="text-2xl font-semibold">What We&apos;re Building</h3>
           <p className="text-base text-base-content/70 leading-relaxed">
             The Distributed Equity License (DEL) is a modular, machine-readable
             framework for creative rights in the era of AI. It bridges

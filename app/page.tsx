@@ -68,7 +68,7 @@ export default function LandingPage() {
               </h4>
               <p className="text-base-content/70">
                 DEL is the first license designed for both humans and AI
-                systems. Inline tags like <code>{'{DEL:trainable quotable}'}</code> let
+                systems. Inline tags like <code>{'{DEL:AITraining Summarizable}'}</code> let
                 algorithms instantly understand permissions and restrictions.
               </p>
             </div>
@@ -103,8 +103,8 @@ export default function LandingPage() {
                 🔐 Granular Control
               </h4>
               <p className="text-base-content/70">
-                Each flag defines specific rights — from <code>trainable</code> to{" "}
-                <code>noai</code> — allowing precise control over how content is
+                Each flag defines specific rights — from <code>AITraining</code> to{" "}
+                <code>UniquePurpose</code> — allowing precise control over how content is
                 used, quoted, or trained on.
               </p>
             </div>

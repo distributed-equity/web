@@ -1,5 +1,6 @@
-const config = {
-  plugins: ["@tailwindcss/postcss"],
+export default {
+  plugins: {
+    "@tailwindcss/postcss": {}, // ✅ required for Tailwind v4 / Turbopack
+    autoprefixer: {},
+  },
 };
-
-export default config;

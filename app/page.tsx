@@ -61,17 +61,19 @@ export default function LandingPage() {
           <h3 className="text-2xl font-semibold">What Makes DEL Unique</h3>
 
           <div className="grid md:grid-cols-2 gap-8 text-left">
+            {/* Feature 1 */}
             <div className="space-y-3">
               <h4 className="font-semibold text-lg text-primary">
                 🧩 Human + Machine Readability
               </h4>
               <p className="text-base-content/70">
                 DEL is the first license designed for both humans and AI
-                systems. Inline tags like <code>{{"{DEL:trainable quotable}"}}</code> let
+                systems. Inline tags like <code>{'{DEL:trainable quotable}'}</code> let
                 algorithms instantly understand permissions and restrictions.
               </p>
             </div>
 
+            {/* Feature 2 */}
             <div className="space-y-3">
               <h4 className="font-semibold text-lg text-primary">
                 ⚖️ Legally Grounded
@@ -83,6 +85,7 @@ export default function LandingPage() {
               </p>
             </div>
 
+            {/* Feature 3 */}
             <div className="space-y-3">
               <h4 className="font-semibold text-lg text-primary">
                 💸 Built-In Micropayments
@@ -94,6 +97,7 @@ export default function LandingPage() {
               </p>
             </div>
 
+            {/* Feature 4 */}
             <div className="space-y-3">
               <h4 className="font-semibold text-lg text-primary">
                 🔐 Granular Control
@@ -105,6 +109,7 @@ export default function LandingPage() {
               </p>
             </div>
 
+            {/* Feature 5 */}
             <div className="space-y-3">
               <h4 className="font-semibold text-lg text-primary">
                 🪞 Moral Rights by Design
@@ -116,6 +121,7 @@ export default function LandingPage() {
               </p>
             </div>
 
+            {/* Feature 6 */}
             <div className="space-y-3">
               <h4 className="font-semibold text-lg text-primary">
                 🌍 Open, Decentralized & Extensible
@@ -126,6 +132,7 @@ export default function LandingPage() {
               </p>
             </div>
 
+            {/* Feature 7 */}
             <div className="space-y-3 md:col-span-2">
               <h4 className="font-semibold text-lg text-primary">
                 🧠 Purpose-Driven Philosophy

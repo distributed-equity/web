@@ -1,11 +1,14 @@
+import type { Config } from 'tailwindcss'
 import defaultTheme from 'tailwindcss/defaultTheme'
+import typography from '@tailwindcss/typography'
+import animate from 'tailwindcss-animate'
 
-export default {
+const config: Config = {
   darkMode: 'class',
   content: [
     './app/**/*.{ts,tsx}',
     './components/**/*.{ts,tsx}',
-    // add any MDX / docs paths if you have them
+    // Add any MDX / docs paths if you have them
   ],
   theme: {
     extend: {
@@ -22,7 +25,7 @@ export default {
           100: '#d9d9d9',
         },
         brand: {
-          // Inspired by palette from Creative Commons style guide :contentReference[oaicite:0]{index=0}
+          // Inspired by Creative Commons style guide
           red: '#ed592f',
           gold: '#efbe00',
           green: '#04a635',
@@ -30,20 +33,21 @@ export default {
           turquoise: '#05b5da',
         },
         accent: {
-          primary: '#05b5da',  // turquoise-ish
+          primary: '#05b5da',   // turquoise-ish
           secondary: '#04a635', // green accent
           highlight: '#efbe00', // gold highlight
         },
       },
       fontFamily: {
-        sans: ['Source Sans Pro', ...defaultTheme.fontFamily.sans],  // following CC’s font choice :contentReference[oaicite:1]{index=1}
+        sans: ['Source Sans Pro', ...defaultTheme.fontFamily.sans],
         mono: ['JetBrains Mono', ...defaultTheme.fontFamily.mono],
       },
       backgroundImage: {
         'gradient-radial': 'radial-gradient(circle at top, var(--tw-gradient-stops))',
         'gradient-conic': 'conic-gradient(from 180deg at center, var(--tw-gradient-stops))',
       },
-      typography: ({ theme }) => ({
+      // Explicitly typed to avoid implicit-any error
+      typography: ({ theme }: { theme: (path: string) => string }) => ({
         DEFAULT: {
           css: {
             color: theme('colors.neutral.200'),
@@ -97,8 +101,7 @@ export default {
       }),
     },
   },
-  plugins: [
-    require('@tailwindcss/typography'),
-    require('tailwindcss-animate'),
-  ],
+  plugins: [typography, animate],
 }
+
+export default config

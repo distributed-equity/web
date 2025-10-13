@@ -150,8 +150,7 @@ export default function LandingPage() {
       {/* Footer */}
       <footer className="w-full py-6 border-t border-base-200 text-center text-sm text-base-content/70">
         <p>
-          © {new Date().getFullYear()} DistributedEquity.org — All rights
-          reserved.
+          © {new Date().getFullYear()} DistributedEquity.org
         </p>
         <p className="mt-1">
           <a

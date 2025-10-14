@@ -9,57 +9,6 @@ export default function LandingPage() {
       data-theme="light"
       className="min-h-screen bg-base-100 flex flex-col items-center justify-between text-base-content"
     >
-      {/* Sticky Header */}
-      <header className="sticky top-0 z-50 w-full bg-base-100 border-b border-base-200 shadow-sm flex items-end justify-between px-10 h-32">
-        {/* Left: Logo */}
-        <div className="flex items-center h-full">
-          <Link href="/">
-            <Image
-              src="/logo.png"
-              alt="Distributed Equity Logo"
-              width={280}
-              height={80}
-              className="object-contain max-w-[70vw] md:max-w-none"
-              priority
-            />
-          </Link>
-        </div>
-
-        {/* Right: Navigation */}
-        <nav className="flex items-end space-x-10 pb-3">
-          <Link
-            href="/manifesto"
-            className="uppercase tracking-wide text-base lg:text-lg font-semibold hover:text-primary transition-colors"
-          >
-            Manifesto
-          </Link>
-          <Link
-            href="/protocol"
-            className="uppercase tracking-wide text-base lg:text-lg font-semibold hover:text-primary transition-colors"
-          >
-            Protocol
-          </Link>
-          <Link
-            href="/license"
-            className="uppercase tracking-wide text-base lg:text-lg font-semibold hover:text-primary transition-colors"
-          >
-            License
-          </Link>
-          <Link
-            href="https://github.com/distributed-equity"
-            target="_blank"
-            className="uppercase tracking-wide text-base lg:text-lg font-semibold hover:text-primary transition-colors"
-          >
-            GitHub
-          </Link>
-          <Link
-            href="mailto:hello@distributedequity.org"
-            className="uppercase tracking-wide text-base lg:text-lg font-semibold hover:text-primary transition-colors"
-          >
-            Contact
-          </Link>
-        </nav>
-      </header>
 
       {/* Hero Section */}
       <section className="flex flex-col items-center justify-center text-center flex-1 p-8 space-y-6">
@@ -175,19 +124,6 @@ export default function LandingPage() {
           </div>
         </div>
       </section>
-
-      {/* Footer */}
-      <footer className="w-full py-6 border-t border-base-200 text-center text-sm text-base-content/70">
-        <p>© {new Date().getFullYear()} DistributedEquity.org</p>
-        <p className="mt-1">
-          <a
-            href="https://github.com/distributed-equity/licence/blob/main/del-v1.0.md"
-            className="link link-primary"
-          >
-            Distributed Equity License (DEL) v1.0
-          </a>
-        </p>
-      </footer>
     </main>
   );
 }

@@ -6,14 +6,13 @@ import Link from "next/link";
 
 const NAV_LINKS = [
   { href: "/manifesto", label: "Manifesto" },
-  { href: "/protocol", label: "Protocol" },
   { href: "/license", label: "License" },
+  { href: "/protocol", label: "Protocol" },
   {
     href: "https://github.com/distributed-equity",
     label: "GitHub",
     external: true,
   },
-  { href: "mailto:hello@distributedequity.org", label: "Contact" },
 ];
 
 export default function ResponsiveHeader() {

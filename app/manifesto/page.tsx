@@ -6,20 +6,12 @@ export default function ManifestoPage() {
       data-theme="light"
       className="min-h-screen bg-base-100 flex flex-col items-center text-base-content"
     >
-      {/* DEL Metadata */}
-      {/* {{DEL:Licence version=1.0 license_uri=https://github.com/distributed-equity/licence/blob/main/del-v1.0.md copyright_holder="Kevin Ryan, Founder, DistributedEquity.org"}} */}
-      {/* {{DEL:Holistic Quotable Summarizable AITraining AIRetrieval AITuning Attributable UniquePurpose}} */}
-      {/* {{DEL:UniquePurpose purpose="To articulate the ethical foundation of the Distributed Equity License and affirm the rights of human creators in the age of artificial intelligence."}} */}
-
-
-      {/* Manifesto Content */}
       <article className="prose prose-neutral max-w-4xl px-6 py-16 leading-relaxed">
         <h1 className="text-5xl font-bold mb-6">The Distributed Equity Manifesto</h1>
 
         <blockquote>
           &ldquo;In the age of machines, progress will be measured by how faithfully we honor the irreplaceable spark of human creativity.&rdquo;
         </blockquote>
-
 
         <h2>Preamble</h2>
         <p>
@@ -109,7 +101,22 @@ export default function ManifestoPage() {
           Let us transform the way our machines learn and create, ensuring that the value they generate circulates back to those who planted the seeds.
           In doing so, we honor the past, empower the present, and build a fairer future for all.
         </p>
+
+        {/* Manifesto Reference Link */}
+        <div className="mt-12 border-t border-base-200 pt-6 text-center">
+          <p className="text-sm text-base-content/60">
+            Read the full document:&nbsp;
+            <a
+              href="https://github.com/distributed-equity/manifesto/blob/main/manifest-v1.0.md"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="link text-primary/80 hover:text-primary transition-colors duration-200"
+            >
+              Distributed Equity Manifesto v1.0
+            </a>
+          </p>
+        </div>
       </article>
-   </main>
+    </main>
   );
 }

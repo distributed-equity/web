@@ -16,9 +16,10 @@ export default function ManifestoPage() {
       <article className="prose prose-neutral max-w-4xl px-6 py-16 leading-relaxed">
         <h1 className="text-5xl font-bold mb-6">The Distributed Equity Manifesto</h1>
 
-        <blockquote className="text-xl italic border-l-4 border-primary pl-4 text-base-content/80 mb-10">
-          "In the age of machines, progress will be measured by how faithfully we honor the irreplaceable spark of human creativity."
+        <blockquote>
+          &ldquo;In the age of machines, progress will be measured by how faithfully we honor the irreplaceable spark of human creativity.&rdquo;
         </blockquote>
+
 
         <h2>Preamble</h2>
         <p>

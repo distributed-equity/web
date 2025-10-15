@@ -141,7 +141,7 @@ This site reflects the principles of **Distributed Equity**:
 | Repository | Description |
 |-------------|-------------|
 | [**manifesto**](https://github.com/distributed-equity/manifesto) | Foundational philosophy — *Distributed Equity Manifesto (Block #0000000000)* |
-| [**licence**](https://github.com/distributed-equity/licence) | Legal definition — *Distributed Equity License v1.0 (Block #0000000001)* |
+| [**license**](https://github.com/distributed-equity/license) | Legal definition — *Distributed Equity License v1.0 (Block #0000000001)* |
 | [**protocol**](https://github.com/distributed-equity/protocol) | Technical implementation — *DEL Protocol v1.0 (Block #0000000002)* |
 
 ---

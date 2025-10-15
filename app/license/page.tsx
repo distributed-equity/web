@@ -12,10 +12,10 @@ export default function LicensePage() {
         </h1>
 
         <p className="text-sm text-base-content/70">
-          This license text is itself licensed under the Distributed Equity
-          License v1.0.  
+          This license text is itself licensed under the{" "}
+          <strong>Distributed Equity License v1.0</strong>.
           <br />
-          <strong>Author:</strong> Kevin Ryan, Founder,{" "}
+          <strong>Author:</strong> Kevin Ryan, Founder,&nbsp;
           <a
             href="https://distributedequity.org"
             className="link text-primary/80 hover:text-primary"
@@ -23,7 +23,7 @@ export default function LicensePage() {
             DistributedEquity.org
           </a>
           <br />
-          <strong>Version:</strong> 1.0  
+          <strong>Version:</strong> 1.0
           <br />
           <strong>Attribution Required:</strong> Yes
         </p>
@@ -34,15 +34,17 @@ export default function LicensePage() {
         <p>
           This <strong>Distributed Equity License</strong> (“License”) is a
           legally binding copyright license that allows authors and rights
-          holders (“Licensors”) to declare how their works may be used by
-          others, particularly by automated systems. It is designed to be
-          enforceable internationally under the Berne Convention for the
-          Protection of Literary and Artistic Works, granting authors exclusive
-          rights to authorize reproduction, adaptation, broadcasting, and other
-          uses of their works. The license combines human-readable instructions
-          with machine-readable tags so that both people and artificial
-          intelligence (“AI”) systems can understand and comply with the
-          permissions and restrictions.
+          holders (“Licensors”) to declare how their works may be used by others,
+          particularly by automated systems. It is designed to be enforceable
+          internationally under the Berne Convention for the Protection of
+          Literary and Artistic Works, which grants authors exclusive rights to
+          authorize reproduction, adaptation, broadcasting, and other uses of
+          their works.
+        </p>
+        <p>
+          The license combines human-readable instructions with machine-readable
+          tags so that both people and artificial intelligence (“AI”) systems can
+          understand and comply with the permissions and restrictions.
         </p>
         <p>
           By embedding DEL tags into a work, the Licensor grants the public
@@ -59,17 +61,20 @@ export default function LicensePage() {
         <ul>
           <li>
             <strong>“DEL Tags”</strong> – Inline markers formatted as{" "}
-            <code>{'{{"{{DEL:flag1 flag2}}"}}'}</code> …{" "}
-            <code>{'{{"{{/DEL:flag1}}"}}'}</code>, with metadata between them,
-            defining rights and restrictions.
+            <code>{`{{DEL:flag1 flag2}}`}</code> …{" "}
+            <code>{`{{/DEL:flag1}}`}</code>, with metadata between the opening
+            and closing tags, used to delineate the scope of rights granted and
+            reserved.
           </li>
           <li>
-            <strong>“Licensed Work”</strong> – Any creative work to which DEL
-            tags and this License have been applied.
+            <strong>“Licensed Work”</strong> – Any literary, artistic,
+            audiovisual, or other creative work to which the Licensor has applied
+            DEL tags and this License.
           </li>
           <li>
-            <strong>“Licensor”</strong> – The author or rights holder granting
-            the license.
+            <strong>“Licensor”</strong> – The natural or legal person who owns or
+            controls copyright or similar rights and grants the rights under this
+            License.
           </li>
           <li>
             <strong>“You”</strong> – The individual or entity exercising rights
@@ -77,103 +82,157 @@ export default function LicensePage() {
           </li>
           <li>
             <strong>“Metadata”</strong> – The information within DEL tags
-            specifying license flags, author, wallet, hashes, etc.
+            specifying license flags, author details, wallet addresses, hashes,
+            and optional metadata.
           </li>
         </ul>
 
         <h2>3. Governing Law and Jurisdiction</h2>
         <p>
-          This License is governed by Irish law under the Berne Convention and
-          subject to the exclusive jurisdiction of the courts of Dublin,
-          Ireland, unless otherwise specified in metadata.
+          This License shall be governed by and construed in accordance with the
+          laws of <strong>Ireland</strong>, recognizing that the Berne Convention
+          provides for national treatment and cross-border enforcement of
+          copyright. Disputes shall be subject to the exclusive jurisdiction of
+          the courts of Dublin, Ireland, unless otherwise designated in metadata.
         </p>
 
         <h2>4. Scope of License and Metadata</h2>
         <p>
-          The Licensor grants You a <strong>non-exclusive, worldwide,
-          non-sublicensable license</strong> to use the work under the specified
-          DEL flags. Rights not explicitly granted are reserved. Metadata blocks
-          must include key details such as <code>license_flags</code>,
-          <code>author</code>, and <code>license_uri</code>.
+          The Licensor grants You a{" "}
+          <strong>non-exclusive, worldwide, non-sublicensable license</strong> to
+          exercise the rights specified by the applicable DEL flags. Rights not
+          expressly granted are reserved. Metadata blocks must specify at least{" "}
+          <code>license_flags</code>, <code>author</code>, and{" "}
+          <code>license_uri</code>, with optional fields such as{" "}
+          <code>wallet</code>, <code>content_hash</code>, or{" "}
+          <code>registry_id</code>.
         </p>
 
-        <h2>5. License Tags and Permissions</h2>
-        <p>
-          Each DEL flag corresponds to a specific permission or restriction.
-          Examples include:
+                <p>
+          The Distributed Equity License uses inline tags to define which rights are granted or restricted.
+          Outer tags set the default permissions, and any nested tags override them.
+          Every licensed work must begin with a root <code>License</code> tag that declares the
+          license metadata. All other permission tags (for example, <code>AITraining</code> or <code>Quotable</code>)
+          appear within this wrapper.
         </p>
+
+        <p>Example syntax:</p>
+
+        <pre className="whitespace-pre-wrap text-sm font-mono bg-neutral text-neutral-content p-4 rounded-xl shadow-sm border border-base-300">
+{`{{DEL:License AITraining AIRetrieval}}
+license_flags:
+  - License
+  - AITraining
+  - AIRetrieval
+author: "Kevin Ryan"
+license_uri: "https://github.com/distributed-equity/license/blob/main/del-v1.0.md"
+{{/DEL:License}}`}
+        </pre>
+
         <ul>
           <li>
-            <code>trainable</code> – permits AI/ML model training.
+            <code>License</code> — root wrapper declaring{" "}
+            <code>version</code>, <code>license_uri</code>, and{" "}
+            <code>copyright_holder</code>.
           </li>
           <li>
-            <code>notrain</code> – forbids AI training.
+            <code>AITraining</code> — permits training AI/ML models. Optional:{" "}
+            <code>permitted</code>, <code>cost_per_kb</code>, <code>btc</code>.
           </li>
           <li>
-            <code>quotable</code> – allows short excerpts (≤ 250 words or 10%).
+            <code>AIRetrieval</code> — permits use in retrieval-augmented
+            generation (RAG), indexing, or embeddings.
           </li>
           <li>
-            <code>micropay</code> – requires micropayment to a wallet address.
+            <code>AITuning</code> — permits fine-tuning or adaptation of existing
+            AI models.
           </li>
           <li>
-            <code>noai</code> – prohibits any AI use.
+            <code>Summarizable</code> — permits summarization, translation, or
+            paraphrase.
           </li>
           <li>
-            <code>publicdomain</code> – dedicates content to the public domain.
+            <code>NoSummarize</code> — prohibits summarization (overrides{" "}
+            <code>Summarizable</code>).
+          </li>
+          <li>
+            <code>Quotable</code> — permits short excerpts with attribution
+            (default ≤ 250 words or 10%; override with{" "}
+            <code>percent</code>/<code>maxwords</code>).
+          </li>
+          <li>
+            <code>NoQuote</code> — prohibits quoting (overrides{" "}
+            <code>Quotable</code>).
+          </li>
+          <li>
+            <code>PublicDomain</code> — irrevocably dedicates content to the
+            public domain (overrides all).
+          </li>
+          <li>
+            <code>Holistic</code> — requires reuse of the entire work in full; no
+            excerpts unless re-enabled in a nested tag.
+          </li>
+          <li>
+            <code>UniquePurpose</code> — restricts reuse for the same declared
+            purpose; requires a <code>purpose:</code> field.
           </li>
         </ul>
 
         <h2>6. Inline Tag Specification</h2>
-        <pre className="whitespace-pre-wrap text-sm bg-base-200 p-3 rounded-md">
+        <pre className="whitespace-pre-wrap text-sm font-mono bg-neutral text-neutral-content p-4 rounded-xl shadow-sm border border-base-300">
 {`{{DEL:flag1 flag2}}
 metadata (YAML or JSON)
 {{/DEL:flag1}}`}
         </pre>
         <p>
-          Systems must treat malformed or unrecognized tags as “all rights
-          reserved.” Inner tags override outer tags.
+          Systems should treat malformed or unrecognized tags as “all rights
+          reserved.” Inner tags override outer tags, and unknown flags have no
+          legal effect.
         </p>
 
         <h2>7. Attribution and Payment Provisions</h2>
         <p>
-          Attribution must include the author’s name, title, and license link.
-          When the <code>micropay</code> flag applies, payments must be sent to
-          the provided wallet address at the declared rate.
+          Attribution must include the author’s name, title, and a link to the
+          license. When the <code>micropay</code> flag is active, payments must
+          be made to the declared wallet address within 30 days of usage.
+          Failure to pay constitutes a breach of the License.
         </p>
 
         <h2>8. Warranties and Disclaimers</h2>
         <p>
-          The Licensed Work is provided “as is,” without warranties. The
-          Licensor is not liable for damages arising from Your use of the work.
+          The Licensed Work is provided “as is.” The Licensor disclaims all
+          warranties, express or implied, including merchantability, fitness for
+          purpose, and non-infringement. The Licensor is not liable for damages
+          arising from Your use of the Licensed Work.
         </p>
 
         <h2>9. Termination and Remedies</h2>
         <p>
-          Rights terminate automatically upon breach. You may reinstate them
-          within 30 days by curing the violation. Failure to do so allows the
-          Licensor to pursue legal remedies.
+          Rights terminate automatically if You breach the License. Cured
+          violations within 30 days may reinstate rights; otherwise the Licensor
+          may pursue damages or injunctive relief. The Licensor retains the
+          right to seek all available legal remedies.
         </p>
 
         <h2>10. Miscellaneous</h2>
-        <p>
-          This License constitutes the entire agreement concerning the Licensed
-          Work. The Licensor may publish updated versions. If new versions are
-          released, they supersede prior versions only if You opt in.
-        </p>
-
-        <h2>11. Signature Block</h2>
-        <pre className="whitespace-pre-wrap text-sm bg-base-200 p-3 rounded-md">
-{`Signed on behalf of DistributedEquity.org (Block #0000000001):
-Kevin Ryan
-Founder, DistributedEquity.org
-Date: 6 August 2025 (UTC+02:00, Europe/Paris)`}
-        </pre>
+        <ul>
+          <li>Unenforceable provisions are severed; the rest remain valid.</li>
+          <li>No waiver is effective unless agreed to by the Licensor.</li>
+          <li>
+            Use of the work does not imply endorsement by the Licensor or third
+            parties.
+          </li>
+          <li>
+            The Licensor may publish new versions of this License; You may opt in
+            by using the newer version.
+          </li>
+        </ul>
 
         <div className="mt-12 border-t border-base-200 pt-6 text-center">
           <p className="text-sm text-base-content/60">
-            Read the full text on GitHub:&nbsp;
+            Read the full document:&nbsp;
             <a
-              href="https://github.com/distributed-equity/licence/blob/main/del-v1.0.md"
+              href="https://github.com/distributed-equity/license/blob/main/del-v1.0.md"
               target="_blank"
               rel="noopener noreferrer"
               className="link text-primary/80 hover:text-primary transition-colors duration-200"

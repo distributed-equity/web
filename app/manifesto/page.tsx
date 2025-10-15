@@ -1,118 +1,205 @@
 "use client";
 
-export default function ManifestoPage() {
+export default function LicensePage() {
   return (
     <main
       data-theme="light"
       className="min-h-screen bg-base-100 flex flex-col items-center text-base-content"
     >
       <article className="prose prose-neutral max-w-4xl px-6 py-16 leading-relaxed">
-        <h1 className="text-5xl font-bold mb-6">The Distributed Equity Manifesto</h1>
+        <h1 className="text-5xl font-bold mb-6">
+          Distributed Equity License (DEL) v1.0
+        </h1>
 
-        <blockquote>
-          &ldquo;In the age of machines, progress will be measured by how faithfully we honor the irreplaceable spark of human creativity.&rdquo;
-        </blockquote>
-
-        <h2>Preamble</h2>
-        <p>
-          We stand at the threshold of an era where artificial intelligence co-creates with humanity.
-          Algorithms listen to our stories, models learn from our art, and automated systems increasingly author output that reaches millions.
-          Yet the collective knowledge and creative work that nourish these systems are often invisible and uncompensated.
-          We witness the extraction of cultural commons without consent and the erasure of provenance in the name of efficiency.
-          The virtues of openness and sharing have been twisted into excuses for exploitation.
-        </p>
-        <p>
-          The <strong>Distributed Equity Manifesto</strong> arises from this tension.
-          It affirms that human creativity is the foundation of intelligence and that our contributions must remain respected, traceable, and rewarded.
-          It recognizes that AI is not separate from us but an extension of our capacities; therefore its learning and output should reflect our moral rights.
-          It asserts that a machine-readable social contract — a distributed equity license — must be woven into the fabric of digital systems
-          to ensure consent, attribution, and equitable compensation. In declaring these principles, we call for a realignment of technology with human dignity.
-        </p>
-
-        <h2>Principles</h2>
-        <ol className="list-decimal list-inside space-y-3">
-          <li>
-            <strong>Human provenance is sacred.</strong>{" "}
-            <em>We believe</em> that every creative work — whether a poem, a song, a dataset, or a drawing — carries the imprint of its author.
-            This provenance must remain visible in any derivative work and be honored as a moral right.
-          </li>
-          <li>
-            <strong>AI learns by listening to us.</strong>{" "}
-            <em>We assert</em> that artificial intelligence owes its existence to human knowledge.
-            It must therefore respect the terms under which that knowledge is shared. To forget who taught it is to commit theft.
-          </li>
-          <li>
-            <strong>Consent is not optional.</strong>{" "}
-            <em>We believe</em> that individuals and communities must have the ability to grant or withhold permission for their works to be used
-            in training, synthesis, or distribution. Participation in the commons is a choice, not an assumption.
-          </li>
-          <li>
-            <strong>Attribution is a duty.</strong>{" "}
-            <em>We assert</em> that systems — human and machine — must provide clear, machine-readable attribution for all sources that inform their output.
-            Recognition is not charity but justice.
-          </li>
-          <li>
-            <strong>Value must circulate.</strong>{" "}
-            <em>We believe</em> that those whose works enrich collective intelligence are entitled to a share of the economic value generated.
-            Distributed equity is the mechanism by which royalties, credit, and recognition flow back to originators.
-          </li>
-          <li>
-            <strong>Transparency through technology.</strong>{" "}
-            <em>We assert</em> that technological infrastructure should make provenance, consent, and compensation traceable and enforceable.
-            Licenses must be readable by machines, and compliance must be verifiable without ambiguity.
-          </li>
-          <li>
-            <strong>AI is a co-author, not an owner.</strong>{" "}
-            <em>We believe</em> that automated systems can participate in creativity but cannot possess moral rights.
-            They reflect and recombine human contributions; they must therefore act in service to their creators and to society.
-          </li>
-          <li>
-            <strong>Solidarity across borders.</strong>{" "}
-            <em>We assert</em> that distributed equity transcends nations and cultures.
-            It is a global accord that recognizes the shared heritage of knowledge and the need to redistribute value fairly, regardless of geography or power.
-          </li>
-        </ol>
-
-        <h2>Vision</h2>
-        <p>
-          We envision a world where the digital commons is a thriving ecosystem of shared creativity,
-          underpinned by mechanisms that honor and reward its contributors.
-          In this future, licenses are not hidden in legal labyrinths but encoded in the very files we exchange.
-          When an AI model generates a piece of music, it carries with it a ledger of the artists whose melodies inspired it;
-          when a dataset is reused, the communities that created it are consulted and compensated.
-        </p>
-        <p>
-          Under the Distributed Equity License, platforms and developers embed respect for provenance into their architectures.
-          Consumers experience generative systems without wondering whose work was taken, because attribution and consent are visible.
-          Economic flows are distributed fairly, enabling creators to sustain their craft while encouraging innovation.
-          AI becomes a true partner — learning responsibly, honoring its teachers, and fostering creativity rather than commodifying it.
+        <p className="text-sm text-base-content/70">
+          This license text is itself licensed under the{" "}
+          <strong>Distributed Equity License v1.0</strong>.
+          <br />
+          <strong>Author:</strong> Kevin Ryan, Founder,&nbsp;
+          <a
+            href="https://distributedequity.org"
+            className="link text-primary/80 hover:text-primary"
+          >
+            DistributedEquity.org
+          </a>
+          <br />
+          <strong>Version:</strong> 1.0
+          <br />
+          <strong>Attribution Required:</strong> Yes
         </p>
 
-        <h2>Commitment</h2>
+        <hr className="my-8 border-base-300" />
+
+        <h2>1. Preamble and Purpose</h2>
         <p>
-          By adopting this manifesto, we commit ourselves to building and advocating for systems that embed respect for human creativity into the core of artificial intelligence.
-          We will design protocols that make consent and attribution machine-enforceable.
-          We will champion policies and standards that recognize distributed equity as a moral imperative.
-          We will educate and empower communities to assert their rights in the digital realm.
-          Above all, we pledge to treat every creative work — whether from a human or an AI — as part of a shared lineage deserving acknowledgment and care.
+          This <strong>Distributed Equity License</strong> (“License”) is a
+          legally binding copyright license that allows authors and rights
+          holders (“Licensors”) to declare how their works may be used by others,
+          particularly by automated systems. It is designed to be enforceable
+          internationally under the Berne Convention for the Protection of
+          Literary and Artistic Works, which grants authors exclusive rights to
+          authorize reproduction, adaptation, broadcasting, and other uses of
+          their works.
         </p>
         <p>
-          We invite developers, artists, researchers, companies, and citizens to join us in realizing this vision.
-          Let us transform the way our machines learn and create, ensuring that the value they generate circulates back to those who planted the seeds.
-          In doing so, we honor the past, empower the present, and build a fairer future for all.
+          The license combines human-readable instructions with machine-readable
+          tags so that both people and artificial intelligence (“AI”) systems can
+          understand and comply with the permissions and restrictions.
+        </p>
+        <p>
+          By embedding DEL tags into a work, the Licensor grants the public
+          certain rights in the work subject to the terms of this License.{" "}
+          <strong>
+            By exercising any rights to a work bearing DEL tags, You accept and
+            agree to be bound by this License.
+          </strong>{" "}
+          The rights granted under this License are irrevocable except as set
+          forth under Section 9 (Termination).
         </p>
 
-        {/* Manifesto Reference Link */}
+        <h2>2. Definitions</h2>
+        <ul>
+          <li>
+            <strong>“DEL Tags”</strong> – Inline markers formatted as{" "}
+            <code>{`{{DEL:flag1 flag2}}`}</code> …{" "}
+            <code>{`{{/DEL:flag1}}`}</code>, with metadata between the opening
+            and closing tags, used to delineate the scope of rights granted and
+            reserved.
+          </li>
+          <li>
+            <strong>“Licensed Work”</strong> – Any creative work to which DEL
+            tags and this License have been applied.
+          </li>
+          <li>
+            <strong>“Licensor”</strong> – The person or entity who owns or
+            controls copyright or similar rights and grants the rights under this
+            License.
+          </li>
+          <li>
+            <strong>“You”</strong> – The individual or entity exercising rights
+            under this License.
+          </li>
+          <li>
+            <strong>“Metadata”</strong> – Information within DEL tags specifying
+            license flags, author details, hashes, wallet addresses, etc.
+          </li>
+        </ul>
+
+        <h2>3. Governing Law and Jurisdiction</h2>
+        <p>
+          This License shall be governed by and construed in accordance with the
+          laws of <strong>Ireland</strong>, recognizing that the Berne Convention
+          provides for cross-border enforcement of copyright. Disputes shall be
+          subject to the exclusive jurisdiction of the courts of Dublin, Ireland,
+          unless otherwise designated in metadata.
+        </p>
+
+        <h2>4. Scope of License and Metadata</h2>
+        <p>
+          The Licensor grants You a{" "}
+          <strong>non-exclusive, worldwide, non-sublicensable license</strong> to
+          exercise the rights specified by the applicable DEL flags. Rights not
+          expressly granted are reserved. Metadata blocks must specify at least
+          <code>license_flags</code>, <code>author</code>, and{" "}
+          <code>license_uri</code>, with optional fields such as{" "}
+          <code>wallet</code>, <code>content_hash</code>, or{" "}
+          <code>registry_id</code>.
+        </p>
+
+        <h2>5. License Tags and Permissions</h2>
+        <p>
+          Each DEL flag corresponds to a specific permission or restriction.
+          Examples include:
+        </p>
+        <ul>
+          <li>
+            <code>AITraining</code> – permits use of content for AI training.
+          </li>
+          <li>
+            <code>AIRetrieval</code> – allows use in retrieval-augmented
+            generation or embeddings.
+          </li>
+          <li>
+            <code>AITuning</code> – allows fine-tuning or adaptation of models.
+          </li>
+          <li>
+            <code>Quotable</code> – permits excerpts up to 250 words or 10 % by
+            default.
+          </li>
+          <li>
+            <code>Holistic</code> – requires reuse of the entire work in full.
+          </li>
+          <li>
+            <code>UniquePurpose</code> – limits reuse for the same declared
+            purpose.
+          </li>
+        </ul>
+
+        <h2>6. Inline Tag Specification</h2>
+        <pre className="whitespace-pre-wrap text-sm bg-base-200 p-3 rounded-md">
+{`{{DEL:flag1 flag2}}
+metadata (YAML or JSON)
+{{/DEL:flag1}}`}
+        </pre>
+        <p>
+          Systems should treat malformed or unrecognized tags as “all rights
+          reserved.” Inner tags override outer tags.
+        </p>
+
+        <h2>7. Attribution and Payment Provisions</h2>
+        <p>
+          Attribution must include the author’s name, title, and a link to the
+          license. If any flag (e.g., <code>micropay</code>) includes payment
+          terms, payments must be sent to the declared wallet address within 30 days.
+        </p>
+
+        <h2>8. Warranties and Disclaimers</h2>
+        <p>
+          The Licensed Work is provided “as is.” The Licensor disclaims all
+          warranties, express or implied, including merchantability and fitness
+          for purpose. The Licensor is not liable for damages arising from use of
+          the Licensed Work.
+        </p>
+
+        <h2>9. Termination and Remedies</h2>
+        <p>
+          Rights terminate automatically if You breach the License. Cured
+          violations within 30 days may reinstate rights; otherwise the Licensor
+          may pursue damages or injunctive relief.
+        </p>
+
+        <h2>10. Miscellaneous</h2>
+        <ul>
+          <li>Unenforceable provisions are severed; the rest remain valid.</li>
+          <li>No waiver is effective unless in writing by the Licensor.</li>
+          <li>
+            Use of the work does not imply endorsement by the Licensor or third
+            parties.
+          </li>
+          <li>
+            The Licensor may publish new versions of this License; You may opt in
+            by using the newer version.
+          </li>
+        </ul>
+
+        <h2>11. Signature Block</h2>
+        <pre className="whitespace-pre-wrap text-sm bg-base-200 p-3 rounded-md">
+{`Signed on behalf of DistributedEquity.org (Block #0000000001):
+Kevin Ryan
+Founder, DistributedEquity.org
+Date: 6 August 2025 (UTC+02:00, Europe/Paris)`}
+        </pre>
+
         <div className="mt-12 border-t border-base-200 pt-6 text-center">
           <p className="text-sm text-base-content/60">
             Read the full document:&nbsp;
             <a
-              href="https://github.com/distributed-equity/manifesto/blob/main/manifest-v1.0.md"
+              href="https://github.com/distributed-equity/licence/blob/main/del-v1.0.md"
               target="_blank"
               rel="noopener noreferrer"
               className="link text-primary/80 hover:text-primary transition-colors duration-200"
             >
-              Distributed Equity Manifesto v1.0
+              Distributed Equity License v1.0
             </a>
           </p>
         </div>

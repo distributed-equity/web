@@ -26,7 +26,7 @@ export default function ResponsiveFooter() {
             © {CURRENT_YEAR} DistributedEquity.org
           </p>
           <Link
-            href="https://github.com/distributed-equity/licence/blob/main/del-v1.0.md"
+            href="https://github.com/distributed-equity/license/blob/main/del-v1.0.md"
             target="_blank"
             rel="noreferrer"
             className="link-hover text-sm text-primary"

@@ -1,4 +1,5 @@
 import type { Config } from "tailwindcss";
+import typography from "@tailwindcss/typography";
 import daisyui from "daisyui";
 
 const config: Config = {
@@ -9,10 +10,10 @@ const config: Config = {
   theme: {
     extend: {},
   },
-  plugins: [daisyui],
+  plugins: [typography, require("daisyui")],
   // @ts-ignore
   daisyui: {
-    themes: ["light", "dark", "cupcake"],
+    themes: ["light", "dark"],
   },
 };
 

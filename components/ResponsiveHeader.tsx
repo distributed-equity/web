@@ -23,11 +23,8 @@ export default function ResponsiveHeader() {
 
   useEffect(() => {
     const handleResize = () => {
-      if (window.innerWidth >= 768) {
-        setMenuOpen(false);
-      }
+      if (window.innerWidth >= 768) setMenuOpen(false);
     };
-
     window.addEventListener("resize", handleResize);
     return () => window.removeEventListener("resize", handleResize);
   }, []);
@@ -35,6 +32,7 @@ export default function ResponsiveHeader() {
   return (
     <header className="sticky top-0 z-50 w-full border-b border-base-200 bg-base-100/95 shadow-sm backdrop-blur supports-[backdrop-filter]:bg-base-100/80">
       <div className="mx-auto flex h-16 max-w-7xl items-center justify-between px-4 transition-all md:h-20 md:px-6">
+        {/* Logo */}
         <Link href="/" className="flex items-center" onClick={closeMenu}>
           <Image
             src="/logo.png"
@@ -46,6 +44,7 @@ export default function ResponsiveHeader() {
           />
         </Link>
 
+        {/* Hamburger (mobile) */}
         <button
           type="button"
           aria-label="Toggle menu"
@@ -74,9 +73,10 @@ export default function ResponsiveHeader() {
           </svg>
         </button>
 
+        {/* Desktop Nav */}
         <nav
           id="primary-navigation"
-          className="hidden items-center space-x-8 text-sm font-semibold uppercase tracking-[0.08em] text-base-content md:flex"
+          className="hidden items-center space-x-8 text-sm font-semibold uppercase tracking-[0.08em] md:flex"
         >
           {NAV_LINKS.map(({ href, label, external }) => (
             <Link
@@ -84,7 +84,7 @@ export default function ResponsiveHeader() {
               href={href}
               target={external ? "_blank" : undefined}
               rel={external ? "noreferrer" : undefined}
-              className="transition hover:text-primary focus-visible:text-primary"
+              className="nav-link"
             >
               {label}
             </Link>
@@ -92,13 +92,14 @@ export default function ResponsiveHeader() {
         </nav>
       </div>
 
+      {/* Mobile Nav */}
       <div
         className={`md:hidden overflow-hidden border-t border-base-200 bg-base-100 transition-all duration-300 ease-out ${
           menuOpen ? "max-h-96 opacity-100" : "max-h-0 opacity-0"
         } ${menuOpen ? "pointer-events-auto" : "pointer-events-none"}`}
         aria-hidden={!menuOpen}
       >
-        <nav className="flex flex-col space-y-2 px-4 py-4 text-sm font-semibold uppercase tracking-[0.08em] text-base-content">
+        <nav className="flex flex-col space-y-2 px-4 py-4 text-sm font-semibold uppercase tracking-[0.08em]">
           {NAV_LINKS.map(({ href, label, external }) => (
             <Link
               key={`${label}-mobile`}
@@ -106,7 +107,7 @@ export default function ResponsiveHeader() {
               target={external ? "_blank" : undefined}
               rel={external ? "noreferrer" : undefined}
               onClick={closeMenu}
-              className="rounded-md px-2 py-2 transition hover:bg-base-200 hover:text-primary focus-visible:bg-base-200 focus-visible:text-primary"
+              className="nav-link-mobile"
             >
               {label}
             </Link>

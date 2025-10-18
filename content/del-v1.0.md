@@ -831,8 +831,3 @@ This license text is itself licensed under:
 | `noai` | ❌ Block all AI use |
 | `notraining` | ❌ Block training only |
 | `noncommercial` | ❌ Block commercial AI |
-
----
-
-*Version 1.0 | October 2025*  
-*Distributed under CC BY-NC-ND 4.0 

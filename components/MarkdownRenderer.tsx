@@ -5,6 +5,7 @@ import ReactMarkdown from "react-markdown";
 import remarkGfm from "remark-gfm";
 import remarkBreaks from "remark-breaks";
 import rehypeSlug from "rehype-slug";
+import type { Element } from "hast";
 
 const LinkIcon = () => (
   <svg
@@ -41,7 +42,7 @@ export default function MarkdownRenderer({ content }: { content: string }) {
         rehypePlugins={[rehypeSlug]}
         components={{
           h1: ({ node, children, ...props }) => {
-            const id = (node as any)?.properties?.id;
+            const id = (node as Element)?.properties?.id as string | undefined;
             return (
               <h1 id={id} {...props}>
                 <a
@@ -51,14 +52,16 @@ export default function MarkdownRenderer({ content }: { content: string }) {
                 >
                   {children}
                 </a>
-                <a href={`#${id}`} aria-hidden="true">
-                  <LinkIcon />
-                </a>
+                {id && (
+                  <a href={`#${id}`} aria-hidden="true">
+                    <LinkIcon />
+                  </a>
+                )}
               </h1>
             );
           },
           h2: ({ node, children, ...props }) => {
-            const id = (node as any)?.properties?.id;
+            const id = (node as Element)?.properties?.id as string | undefined;
             return (
               <h2 id={id} {...props}>
                 <a
@@ -68,14 +71,16 @@ export default function MarkdownRenderer({ content }: { content: string }) {
                 >
                   {children}
                 </a>
-                <a href={`#${id}`} aria-hidden="true">
-                  <LinkIcon />
-                </a>
+                {id && (
+                  <a href={`#${id}`} aria-hidden="true">
+                    <LinkIcon />
+                  </a>
+                )}
               </h2>
             );
           },
           h3: ({ node, children, ...props }) => {
-            const id = (node as any)?.properties?.id;
+            const id = (node as Element)?.properties?.id as string | undefined;
             return (
               <h3 id={id} {...props}>
                 <a
@@ -85,9 +90,11 @@ export default function MarkdownRenderer({ content }: { content: string }) {
                 >
                   {children}
                 </a>
-                <a href={`#${id}`} aria-hidden="true">
-                  <LinkIcon />
-                </a>
+                {id && (
+                  <a href={`#${id}`} aria-hidden="true">
+                    <LinkIcon />
+                  </a>
+                )}
               </h3>
             );
           },

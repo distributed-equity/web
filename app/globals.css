@@ -114,3 +114,27 @@
     @apply text-primary;
   }
 }
+
+/* -------------------------------------
+   Responsive Overflow Fix
+   ------------------------------------- */
+@layer base {
+  /* Prevent any element from pushing the layout horizontally */
+  html,
+  body {
+    @apply overflow-x-hidden;
+  }
+
+  /* Ensure code blocks and wide markdown content scroll properly */
+  pre,
+  code,
+  table,
+  img {
+    @apply max-w-full;
+  }
+
+  pre {
+    @apply overflow-x-auto rounded-xl p-4 bg-neutral text-neutral-content border border-base-300 font-mono text-sm;
+  }
+}
+

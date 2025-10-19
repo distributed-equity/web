@@ -16,14 +16,14 @@ export default function ResponsiveFooter() {
         <button
           onClick={scrollToTop}
           aria-label="Scroll to top"
-          className="rounded-md border border-transparent p-1 transition-all duration-200 hover:border-primary focus-visible:border-primary"
+          className="cursor-pointer bg-transparent p-0 border-none focus:outline-none"
         >
           <Image
             src="/logo-square-black-bg.png"
             alt="Distributed Equity Logo"
             width={30}
             height={30}
-            className="h-auto w-16 object-contain opacity-90 md:w-20"
+            className="h-auto w-16 object-contain opacity-90 md:w-20 hover:opacity-100 transition-opacity duration-200"
           />
         </button>
 

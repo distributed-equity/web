@@ -3,7 +3,7 @@
 
 ---
 
-**Release Notes - DEL Protocol v1.0 (October 15, 2025)**
+**Release Notes - DEL Protocol v1.0**
 
 This is the initial release of the Distributed Equity Protocol, providing technical specifications for implementing the Distributed Equity License (DEL) v1.0 framework.
 
@@ -21,9 +21,9 @@ See Section 12 for important limitations and disclaimers.
 
 **Version**: 1.0
 
-**Block Number**: #0002
+**Block Number**: #0000000002
 
-**Dependencies**: DEL License v1.0 (#0001), DEL Manifesto (#0000)
+**Dependencies**: DEL License v1.0 (#0000000001), DEL Manifesto (#0000000000)
 
 ---
 
@@ -112,18 +112,18 @@ The DEL Protocol operates in three layers:
 │   - Rights grants and restrictions      │
 │   - Legal definitions and obligations   │
 └─────────────────────────────────────────┘
-              ↓
+                   ↓
 ┌─────────────────────────────────────────┐
 │   Protocol Layer (DEL Protocol v1.0)    │
 │   - Tag syntax and metadata schema      │
 │   - Parsing rules and validation        │
 │   - Payment and attribution protocols   │
 └─────────────────────────────────────────┘
-              ↓
+                   ↓
 ┌─────────────────────────────────────────┐
 │   Implementation Layer                  │
 │   - Parser libraries and validators     │
-│   - Platform integrations              │
+│   - Platform integrations               │
 │   - Registry services                   │
 └─────────────────────────────────────────┘
 ```
@@ -134,15 +134,15 @@ The DEL ecosystem uses a block-based versioning system:
 
 | Block # | Document | Version | Status |
 |---------|----------|---------|--------|
-| #0000 | DEL Manifesto | 1.0 | Published |
-| #0001 | DEL License | 1.0 | Published |
-| #0002 | DEL Protocol | 1.0 | **This document** |
-| #0003+ | Future extensions | TBD | Reserved |
+| #0000000000 | DEL Manifesto | 1.0 | Published |
+| #0000000001 | DEL License | 1.0 | Published |
+| #0000000002 | DEL Protocol | 1.0 | **This document** |
+| #0000000003+ | Future extensions | TBD | TBD |
 
 **Block Numbering Rules:**
 - Core documents use sequential block numbers
 - Each block is immutable once published
-- New versions create new blocks (e.g., License v2.0 → #0010)
+- New versions create new blocks (e.g., License v2.0 → #0000000010)
 - Block hashes provide cryptographic verification
 
 ### 2.3 Component Overview
@@ -1477,13 +1477,13 @@ Each major document receives a block number:
 
 | Block | Document | Current Version |
 |-------|----------|-----------------|
-| #0000 | DEL Manifesto | 1.0 |
-| #0001 | DEL License | 1.0 |
-| #0002 | DEL Protocol | 1.0 |
+| #0000000000 | DEL Manifesto | 1.0 |
+| #0000000001 | DEL License | 1.0 |
+| #0000000002 | DEL Protocol | 1.0 |
 
 Future major versions increment the block:
-- Protocol v2.0 → Block #0012
-- License v2.0 → Block #0011
+- Protocol v2.0 → Block #0000000012
+- License v2.0 → Block #0000000011
 
 ### 10.3 Flag Extension Process
 
@@ -1732,11 +1732,9 @@ DistributedEquity.org commits to:
 
 ---
 
-## 13. Implementation Resources
+## 13. Implementation Resources (Planned)
 
-### 13.1 Reference Implementations
-
-Complete reference parsers are available in the DEL Protocol repository:
+### 13.1 Reference Implementations (Planned)
 
 **Python Parser:**
 - Repository: https://github.com/distributed-equity/del-parser-python
@@ -1763,9 +1761,8 @@ del-validate --recursive ./src
 del-validate --format json --output report.json ./src
 ```
 
-### 13.2 Integration Libraries
+### 13.2 Integration Libraries (Planned)
 
-**Available Packages:**
 - Python: `del-protocol`
 - JavaScript/TypeScript: `@del/protocol`
 - Ruby: `del-protocol` (community)
@@ -1774,11 +1771,7 @@ del-validate --format json --output report.json ./src
 ### 13.3 Documentation and Support
 
 - **Protocol Specification**: https://github.com/distributed-equity/protocol
-- **Implementation Guide**: https://docs.del.org/implementation
-- **API Reference**: https://docs.del.org/api
-- **Community Forum**: https://discuss.del.org
-- **GitHub Issues**: https://github.com/distributed-equity/protocol/issues
-- **Email**: contact@distributedequity.org
+- **Email**: hello@distributedequity.org
 
 ---
 
@@ -1949,13 +1942,21 @@ https://github.com/distributed-equity/protocol
 - Payment infrastructure components
 - Registry implementations
 
-**Community Discussions:**
-https://github.com/distributed-equity/protocol/discussions
-
 **Contact:**
-- Email: contact@distributedequity.org
+- Email: hello@distributedequity.org
 - GitHub: @distributed-equity
 - Website: https://distributedequity.org
+
+---
+
+```yaml
+
+Signed on behalf of DistributedEquity.org (Block #0000000001):
+Kevin Ryan  
+Founder, DistributedEquity.org  
+Date: 20 October 2025 (UTC+02:00, Europe/Dublin)
+
+```
 
 ---
 

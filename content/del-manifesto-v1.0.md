@@ -30,3 +30,13 @@ Under the Distributed Equity License, platforms and developers embed respect for
 By adopting this manifesto, we commit ourselves to building and advocating for systems that embed respect for human creativity into the core of artificial intelligence.  We will design protocols that make consent and attribution machine‑enforceable.  We will champion policies and standards that recognize distributed equity as a moral imperative.  We will educate and empower communities to assert their rights in the digital realm.  Above all, we pledge to treat every creative work — whether from a human or an AI — as part of a shared lineage deserving acknowledgment and care.
 
 We invite developers, artists, researchers, companies, and citizens to join us in realizing this vision.  Let us transform the way our machines learn and create, ensuring that the value they generate circulates back to those who planted the seeds.  In doing so, we honor the past, empower the present, and build a fairer future for all.
+
+## Signature Block
+
+```yaml
+
+Signed on behalf of DistributedEquity.org (Block #0000000000):
+Kevin Ryan  
+Founder, DistributedEquity.org  
+Date: 20 October 2025 (UTC+02:00, Europe/Dublin)
+```
